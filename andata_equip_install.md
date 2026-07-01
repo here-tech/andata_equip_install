@@ -71,7 +71,7 @@ if [ -z "$SSH_TTY" ] && [ "$TERM" != "linux" ] && pgrep -x SophUI > /dev/null 2>
     printf '\033]10;#FFFFFF\007'
     printf '\033[48;2;0;0;53m\033[38;2;255;255;255m'
     printf '\033[2J\033[H\033[3J'
-    cd /data/claude-code-andata-zhenyu || exit 1
+    cd /data/claude-code-andata || exit 1
     exec bun run dev
 fi
 ```
