@@ -190,7 +190,7 @@ sudo pkill -f "SophUI"
 | `/bm_services/SophonHDMI/run_hdmi_show.sh` | 主启动脚本 (未修改) |
 | `/home/linaro/.bashrc` | Shell 配置 (追加 Claude Code 启动逻辑) |
 | `/etc/systemd/system/SophonHDMI.service` | systemd 服务定义 (未修改) |
-| `/data/claude-code-andata-zhenyu/` | Claude Code 项目目录 |
+| `/data/claude-code-andata/` | Claude Code 项目目录 |
 
 ## 七、二进制关键偏移速查表
 
